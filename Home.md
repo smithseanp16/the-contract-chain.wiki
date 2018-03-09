@@ -78,3 +78,20 @@ Sources:
 https://www.cnbc.com/2016/11/25/before-saying-i-do-more-millennials-say-prenup.html
 http://www.streetdirectory.com/travel_guide/13993/legal_matters/a_harvard_law_school_takes_a_look_at_prenuptial_agreements.html
 https://brandongaille.com/18-interesting-prenuptial-agreement-statistics/
+
+Prenuptial Agreement Contents Guidance
+What can and not be included in a prenup
+   http://family.findlaw.com/marriage/what-can-and-cannot-be-included-in-prenuptial-agreements.html
+
+State by state variations
+   https://www.susantperkins.com/prenup-laws-variations/
+
+Legal allowances of a prenuptial agreement
+   https://www.nolo.com/legal-encyclopedia/prenuptial-agreements-what-law-allows-30283.html
+
+Walkthrough
+   https://www.rocketlawyer.com/form/prenuptial-agreement.rl?stickyTrack=9gxXrE8j#/
+
+Example
+   https://www.theknot.com/content/prenuptial-agreement-sample-form-mistakes
+   https://www.prenuptialagreements.org/prenuptial-agreement-sample/
